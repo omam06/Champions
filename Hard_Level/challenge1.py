@@ -1,3 +1,6 @@
+# Return the index of two numbers whose sum equals target.
+
+
 def two_sum(numbers, target):
     seen = {}
 
